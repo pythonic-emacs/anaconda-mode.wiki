@@ -14,7 +14,7 @@ I was behind a firewall so I used the following code to install them to the prop
     import os, sys
     from setuptools.command import easy_install
     version = "0.1.6"
-    directory = os.path.join("/home/username/.emacs.d/anaconda-mode/", version)
+    directory = os.path.join("/home/user/.emacs.d/anaconda-mode/", version)
     sys.path.append(directory)
     local_package_dir = '/home/user/anaconda_mode_pkg/'
     easy_install.main(['-d', directory,            # install package to DIR
