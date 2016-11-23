@@ -8,8 +8,8 @@ I started with Anaconda3-4.2.0 and needed the following python packages:
     anaconda_mode
     jedi
 
-anaconda-mode will install them for from pypi you into ~/.emacs.d/anaconda-mode/0.1.6/.
-I was behind a firewall so I used the following code to install to the proper location them with easy_install.
+anaconda-mode will install them from pypi you into ~/.emacs.d/anaconda-mode/0.1.6/.
+I was behind a firewall so I used the following code to install them to the proper location them with easy_install.
 
     import os, sys
     from setuptools.command import easy_install
