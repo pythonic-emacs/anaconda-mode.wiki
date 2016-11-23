@@ -9,7 +9,7 @@ I started with Anaconda3-4.2.0 and needed the following python packages:
     jedi
 
 anaconda-mode will install them from pypi you into ~/.emacs.d/anaconda-mode/0.1.6/.
-I was behind a firewall so I used the following code to install them to the proper location them with easy_install.
+I was behind a firewall so I used the following code to install them to the proper location them with easy_install. The downloaded files from pypi were placed into '/home/user/anaconda_mode_pkg/'
 
     import os, sys
     from setuptools.command import easy_install
