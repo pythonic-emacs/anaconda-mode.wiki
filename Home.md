@@ -23,3 +23,11 @@ I was behind a firewall so I used the following code to install them to the prop
                        '-Z',                       # don't install as a zipfile, no matter what
                        '-f', local_package_dir,    # additional URL(s) to search for packages
                        'anaconda_mode==' + version])
+
+
+If the dependencies are already installed, avoid installing again by adding the following empty directories to the directory stored in (anaconda-mode-server-directory) (typically ~/.emacs.d/anaconda-mode/<version>)
+
+jedi.egg
+service_factory.egg
+
+see https://github.com/pythonic-emacs/anaconda-mode/issues/340
